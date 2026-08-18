@@ -27,8 +27,7 @@ This is a **binary classification** problem.
 
 ## c. GitHub Repository Link
 
-> **TODO:** Replace this with your actual repository URL after you push these
-> files, e.g. `https://github.com/<your-username>/ml-assignment-2-breast-cancer`
+https://github.com/SUMEDHARAMACHANDRUNI03/ml-assignment-2
 
 ## d. Models Used
 
@@ -98,5 +97,7 @@ streamlit run app.py
 
 ## Live App
 
-> **TODO:** Replace with your deployed Streamlit Community Cloud URL, e.g.
+🚀 **Deployed Application:** https://ml-assignment-2-w722abggk7h3zdughwdz9s.streamlit.app/
+
+The interactive Streamlit application is now live and ready to use! You can upload test data, select a classification model, and view predictions along with detailed evaluation metrics.
 > `https://<your-app-name>.streamlit.app`
